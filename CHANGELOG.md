@@ -1,5 +1,14 @@
 # Changelog
 
+## [v0.2.12](https://github.com/runapi-ai/seedance/releases/tag/v0.2.12) - 2026-08-12
+
+### Added
+- Document Seedance 2.5 text, frame-guided, and multimodal reference request patterns.
+
+### Changed
+- Generate the seedance skill from the shared RunAPI recipe with contract-discovered request rules and task behavior, direct local media inputs, complete result verification, and bounded recovery.
+
+
 ## [v0.2.11](https://github.com/runapi-ai/seedance/releases/tag/v0.2.11) - 2026-08-10
 
 ### Changed
