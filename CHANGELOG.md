@@ -1,5 +1,11 @@
 # Changelog
 
+## [v0.3.0](https://github.com/runapi-ai/seedance/releases/tag/v0.3.0) - 2026-11-30
+
+### Added
+- Support Seedance 2.5 Flash with frame and audio-only references and explicit reference task types.
+
+
 ## [v0.2.12](https://github.com/runapi-ai/seedance/releases/tag/v0.2.12) - 2026-08-12
 
 ### Added
