@@ -3,8 +3,6 @@
   "version": "0.3.0",
   "description": "RunAPI Seedance skill for Claude Code, Codex, Gemini CLI, Cursor, and 50+ agents",
   "skills": [
-    {
-      "path": "skills/seedance/SKILL.md"
-    }
+    "./skills/seedance"
   ]
 }

@@ -55,12 +55,24 @@ jobs:
             if (!/^\d+\.\d+\.\d+$/.test(manifest.version)) throw new Error(`${file} has invalid version`);
             if (!Array.isArray(manifest.skills) || manifest.skills.length === 0) throw new Error(`${file} has no skills`);
             for (const skill of manifest.skills) {
-              if (!skill.path?.startsWith("skills/") || !skill.path.endsWith("/SKILL.md") || !fs.existsSync(skill.path)) {
-                throw new Error(`${file} has invalid skill path`);
+              let skillFile;
+              if (file === ".claude-plugin/plugin.json") {
+                if (typeof skill !== "string" || !skill.startsWith("./skills/")) {
+                  throw new Error(`${file} has invalid Claude plugin skill path`);
+                }
+                skillFile = `${skill.replace(/^\.\//, "")}/SKILL.md`;
+              } else {
+                if (!skill?.path?.startsWith("skills/") || !skill.path.endsWith("/SKILL.md")) {
+                  throw new Error(`${file} has invalid skill path`);
+                }
+                skillFile = skill.path;
               }
-              const body = fs.readFileSync(skill.path, "utf8");
+              if (!fs.existsSync(skillFile)) {
+                throw new Error(`${file} missing skill file ${skillFile}`);
+              }
+              const body = fs.readFileSync(skillFile, "utf8");
               if (!/^---\n[\s\S]*?^name:\s*\S+[\s\S]*?^description:\s*\S+[\s\S]*?^---$/m.test(body)) {
-                throw new Error(`${skill.path} has invalid frontmatter`);
+                throw new Error(`${skillFile} has invalid frontmatter`);
               }
             }
           }
