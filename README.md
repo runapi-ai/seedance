@@ -21,7 +21,7 @@
 </div>
 <br/>
 
-Generate video with Seedance 1.5 Pro, 2.0, 2.0 Fast, 2.0 Mini, and 2.5 text, frame, and reference workflows. This skill helps Claude Code, Codex, Gemini CLI, Cursor, and 50+ agents integrate Seedance through RunAPI.
+Generate video with Seedance 1.5 Pro, 2.0, 2.0 Fast, 2.0 Mini, 2.5, 2.5 Flash, 2.6, and 2.6 Flash text, frame, reference, and Seedance 2.5 draft workflows. This skill helps Claude Code, Codex, Gemini CLI, Cursor, and 50+ agents integrate Seedance through RunAPI.
 
 The canonical agent file is `skills/seedance/SKILL.md`.
 
@@ -79,6 +79,9 @@ const url = result.videos[0].url;
 - [2.0 fast](https://runapi.ai/models/seedance/2.0-fast)
 - [2.0 mini](https://runapi.ai/models/seedance/2-mini)
 - [2.5](https://runapi.ai/models/seedance/2.5)
+- [2.5 flash](https://runapi.ai/models/seedance/2.5-flash)
+- [2.6](https://runapi.ai/models/seedance/2.6)
+- [2.6 flash](https://runapi.ai/models/seedance/2.6-flash)
 
 ## Agent rules
 
